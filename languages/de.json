@@ -1,0 +1,193 @@
+{
+    "meta": {
+        "title": "Batteriespeicher Konfigurator",
+        "meta_description": "Berechnen Sie Ihre ideale Batteriespeicherkapazität basierend auf Ihren Energiebedürfnissen und fordern Sie ein personalisiertes Angebot an."
+    },
+    
+    "header": {
+        "homepagebutton": "Startseite"
+    },
+    
+    "form": {
+        "header_title": "Batteriespeicher Konfigurator",
+        "header_description": "Berechnen Sie Ihre ideale Batteriespeicherkapazität basierend auf Ihren Energiebedürfnissen und fordern Sie ein personalisiertes Angebot an."
+    },
+
+    "formstep_1": {
+        "title": "Schritt 1: Photovoltaik-Anlageninformationen",
+        "size_title": "Photovoltaik-Anlagengrösse (kWp)",
+        "size_placeholder": "10,5 kWp",
+        "size_comment": "Geben Sie die Nennleistung Ihrer Solaranlage ein",
+        "status_title": "Photovoltaik-Anlagenstatus",
+        "status_1_title": "Bestehende Photovoltaik-Anlage",
+        "status_1_description": "Bereits installiert und betriebsbereit",
+        "status_2_title": "Geplante Photovoltaik-Anlage",
+        "status_2_description": "Wird mit der Batterie installiert",    
+
+        "help_size_title": "PV-Anlagengrösse:",
+        "help_size_description": "Die Anlagengrösse hilft uns, die optimale Batteriespeicherlösung für Ihre Bedürfnisse zu bestimmen.",
+        "help_how_to_find_title": "So finden Sie Ihre PV-Anlagengrösse:",
+        "help_how_to_find_1": "Überprüfen Sie Ihre Solaranlagen-Dokumente",
+        "help_how_to_find_2": "Schauen Sie sich Ihre Wechselrichter-Spezifikationen an",
+        "help_how_to_find_3": "Kontaktieren Sie Ihren Solarinstallateur",
+        "help_status_title": "Anlagenstatus:",
+        "help_status_description": "Der Anlagenstatus hilft uns, den optimalen Integrationsansatz für Ihre Batteriespeicherlösung zu bestimmen.",
+        "help_existing": "Bestehend: Ihre Solaranlage ist bereits gebaut",
+        "help_planned": "Geplant: Sie planen den Bau einer Anlage der angegebenen Grösse"
+    },
+    
+    "formstep_2": {
+        "title": "Schritt 2: Wechselrichter-Kompatibilität",
+        "subtitle": "Wählen Sie Ihren Wechselrichtertyp",
+        "select_inverter_placeholder": "Wählen Sie Ihren Wechselrichter...",
+        "not_determined": "Noch nicht bestimmt",
+        "other": "Andere",
+        "other_placeholder": "Bitte spezifizieren Sie Ihr Wechselrichtermodell",
+        "error_required": "Bitte wählen Sie einen Wechselrichtertyp aus.",
+
+        "help_title": "Auswirkungen der Wechselrichter-Kompatibilität",
+        "help_description_1": "Ihre Wechselrichterwahl bestimmt die optimale Integrationsmethode für Ihr Batteriesystem. Nicht alle Wechselrichter sind gleichermassen kompatibel mit Batteriespeichersystemen. Basierend auf Ihrer Auswahl empfehlen wir entweder AC- oder DC-gekoppelte Lösungen."
+    },
+    
+    "formstep_3": {
+        "title": "Schritt 3: Energieverbrauch",
+        "household_persons_label": "Anzahl Personen im Haushalt",
+        "household_persons_placeholder": "2",
+        "household_persons_help": "Geben Sie die Anzahl der in Ihrem Haushalt lebenden Personen ein",
+        "additional_consumers_label": "Zusätzliche Energieverbraucher",
+        "additional_consumers_subtitle": "Wählen Sie eine oder mehrere Optionen",
+
+        "energy_needs_title": "Verstehen Ihrer Energiebedürfnisse",
+        "energy_needs_description": "Ihre täglichen und saisonalen Energieverbrauchsinformationen sowie Informationen über Ihre einzelnen Verbraucher helfen uns, ein genaueres Lastprofil zu erstellen. Dies ermöglicht es uns, Ihren Speicher präziser zu dimensionieren. Ein Elektrofahrzeug wird oft nachts angeschlossen und beeinflusst daher das tägliche Lastprofil. Eine Wärmepumpe wird in den kalten Monaten viel häufiger verwendet und hat daher mehr Einfluss auf das saisonale Lastprofil.",
+        "consumer_guidelines": "Richtlinien für Energieverbraucher:",
+        "heat_pump": "Wärmepumpe: Typischerweise 15 - 40 kWh/Tag je nach Hausgrösse",
+        "electric_vehicle": "Elektrofahrzeug: ~0,2 kWh pro gefahrenem km/Tag",
+        "other_consumers": "Andere elektrische Verbraucher: Poolpumpen, Elektroheizung, etc."
+    },
+    
+    "consumers": {
+        "heat_pump_label": "Wärmepumpe in kWh/Tag",
+        "heat_pump_placeholder": "kWh/Tag",
+        "heat_pump_help": "Geben Sie den geschätzten täglichen Verbrauch für die Wärmepumpe ein.",
+        "heat_pump_average": "Im Durchschnitt rechnen wir mit 1,3 kWh/Tag pro Person.",
+        "electric_vehicle_label": "Elektrofahrzeug in km/Tag",
+        "electric_vehicle_placeholder": "km/Tag",
+        "electric_vehicle_help": "Geben Sie die geschätzte tägliche Nutzung des Elektrofahrzeugs ein.",
+        "electric_vehicle_help_2": "Wir berechnen den Verbrauch basierend auf einem Durchschnittswert von 0,2 kWh pro gefahrenem Kilometer.",
+        "other_consumers_label": "Andere elektrische Verbraucher in kWh/Tag",
+        "other_consumers_placeholder": "kWh/Tag",
+        "other_consumers_help": "Wir berücksichtigen bereits 3,9 kWh pro Person und Tag. Geben Sie ggf. den zusätzlichen geschätzten täglichen Verbrauch von weiteren elektrischen Geräte an."
+    },
+    
+    "help": {
+        "toggle": "ℹ️ Hilfe benötigt?",
+        "hide": "✕ Ausblenden"
+    },
+    
+    "navigation": {
+        "back": "← Zurück",
+        "next": "Weiter →",
+        "start": "Starten",
+        "submit": "Batterieempfehlung berechnen"
+    },
+    
+    "contact": {
+        "header_title": "Fordern Sie Ihr personalisiertes Angebot an",
+        "header_description": "Bitte geben Sie Ihre Kontaktinformationen an, um ein detailliertes Batteriespeicher-Angebot zu erhalten.",
+        "personal_info_title": "Persönliche Informationen",
+        "company_name_label": "Firmenname",
+        "first_name_label": "Vorname *",
+        "last_name_label": "Nachname *",
+        "email_label": "E-Mail-Adresse *",
+        "phone_label": "Telefonnummer",
+        "address_info_title": "Adressinformationen",
+        "street_label": "Adresse *",
+        "postal_code_label": "Postleitzahl *",
+        "city_label": "Stadt *",
+        "additional_notes_label": "Zusätzliche Kommentare oder Fragen",
+        "additional_notes_placeholder": "Teilen Sie uns bitte besondere Anforderungen, Fragen oder zusätzliche Informationen mit, die uns bei der Vorbereitung Ihres Angebots helfen würden...",
+        "installer_question": "Ich bin ein Installateur",
+        "installer_yes": "Ja",
+        "installer_no": "Nein",
+        "privacy_consent": "Ich stimme der Verarbeitung meiner persönlichen Daten zum Zweck der Erstellung eines personalisierten Angebots zu. *",
+        "newsletter_consent": "Ich möchte Updates zu Batteriespeicherlösungen und Energieeffizienz-Tipps erhalten.",
+        "back": "← Zurück",
+        "submit": "Anfrage senden"
+    },
+    
+    "results": {
+        "header_title": "Ihre Batterieempfehlung",
+        "header_description": "Basierend auf Ihren Energiebedürfnissen haben wir die optimale Batteriespeicherlösung für Sie berechnet.",
+        
+        "your_details_title": "Ihre Details",
+        "pv_size_result": "PV-Anlagengrösse:",
+        "system_status_result": "Anlagenstatus:",
+        "system_status_existing": "Installiert und in Betrieb",
+        "system_status_planned": "In Planung",
+        "inverter_model_result": "Wechselrichtermodell:",
+        "num_persons_result": "Anzahl Personen:",
+        "heat_consumption_result": "Wärmepumpenverbrauch:",
+        "ev_consumption_result": "Elektrofahrzeugverbrauch:",
+        "other_consumption_result": "Andere Verbraucher:",
+        "battery_system_title": "Empfohlenes Batteriesystem",
+        "recommended_capacity_label": "Empfohlene Speicherkapazität:",
+        "suggested_product_label": "Vorgeschlagenes Produkt:",
+        
+        "back": "← Zurück zum Konfigurator",
+        "get_offer": "Jetzt personalisiertes Angebot erhalten"
+    },
+    
+    "usp": {
+        "energy_title": "Ihre Energie, nachhaltig gespeichert",
+        "energy_description": "Intelligente und nachhaltige Second-Life-Batterielösungen, die Ihre Lichter an und Ihre Energiekosten niedrig halten.",
+        
+        "self_consumption_title": "Eigenverbrauchsoptimierung",
+        "self_consumption_description": "Speichern Sie überschüssige Solarenergie tagsüber und nutzen Sie sie, wenn Sie sie am meisten brauchen. Maximieren Sie Ihre PV-Investition und reduzieren Sie Ihre Netzabhängigkeit.",
+        
+        "off_grid_title": "Backup und Netzunabhängigkeit",
+        "off_grid_description": "Halten Sie Ihre kritischen Abläufe auch bei Netzausfall am Laufen. Unsere modularen LFP-Batteriesysteme gewährleisten nahtlose Energiekontinuität in Wohn-, Gewerbe- und Industrieanwendungen.",
+        
+        "reliability_title": "Zuverlässigkeit",
+        "reliability_description": "Wir garantieren 10 Jahre (oder 5000 Zyklen) auf alle unsere Produkte und bieten vorausschauende Wartung mit einem engagierten Schweizer Support-Team."
+    },
+    
+    "calculation": {
+        "title": "So haben wir berechnet",
+        "base_need_label": "Grundbedarf:",
+        "base_need_description": "Die Grundkapazität wird als gewichteter Durchschnitt der PV-basierten Mindestkapazität (1,2× PV-Leistung) und der personenbasierten Kapazität (3,9 kWh pro Person) berechnet.",
+        
+        "heat_pump_addition_label": "Wärmepumpen-Zusatz:",
+        "heat_pump_addition_description": "Da die PV-Anlage die Wärmepumpe typischerweise tagsüber abdeckt, wird der Bedarf mit 0,6 multipliziert.",
+        
+        "ev_addition_label": "Elektrofahrzeug-Zusatz:",
+        "ev_addition_description": "Um Ihren Ladebedarf zu decken, berechnen wir das 0,2-fache der täglichen Reichweite",
+        
+        "other_addition_label": "Andere elektrische Verbraucher-Zusatz:",
+        "other_addition_description": "Wir übernehmen direkt den von Ihnen angegebenen Wert für zusätzliche elektrische Verbraucher und fügen ihn zur erforderlichen Kapazität hinzu.",
+        
+        "total_capacity_label": "Insgesamt ergibt das eine optimale Speichergrösse von etwa:",
+        "max_capacity_recommendation": "Für die Eigenbedarfsoptimierung empfehlen wir Ihnen nicht mehr als",
+        "max_capacity_reason": "aufgrund Ihrer PV-Anlagenleistung.",
+        "max_capacity_reason_addition": "(Maximal: Nennleistung der PV-Anlage x 2)",
+        "disclaimer_text": "Diese Empfehlung basiert auf einer groben Schätzung Ihrer Daten. Für eine präzise Dimensionierung und optimale Produktauswahl kontaktieren Sie uns für eine individuelle Beratung - so können wir gemeinsam die beste Lösung für Ihr Projekt entwickeln."
+    },
+    
+    "units": {
+        "persons": "Person(en)",
+        "km_day": "km/Tag",
+        "kwh_day": "kWh/Tag",
+        "kwh": "kWh", 
+        "kwp": "kWp"
+    }, 
+
+    "success": {
+        "title": "Formular erfolgreich gesendet",
+        "meta_description": "Vielen Dank für Ihre Anfrage. Wir werden uns in Kürze bei Ihnen melden.",
+        "heading": "Vielen Dank für Ihre Anfrage!",
+        "message": "Wir haben Ihre Informationen erhalten und werden uns in Kürze bei Ihnen melden.",
+        "back_button": "Zurück zur Startseite"
+    },
+
+    "option-comment": "Wählen Sie eine Option", 
+    "multi-option-comment": "Wählen Sie eine oder mehrere Optionen"
+}

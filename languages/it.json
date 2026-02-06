@@ -1,0 +1,187 @@
+{
+    "meta": {
+        "title": "Configuratore di Accumulo Batteria",
+        "meta_description": "Trova la tua capacità ideale di accumulo batteria basata sui tuoi bisogni energetici e richiedi un preventivo personalizzato."
+    },
+    
+    "header": {
+        "homepagebutton": "Homepage"
+    },
+    
+    "form": {
+        "header_title": "Configuratore di Accumulo Batteria",
+        "header_description": "Trova la tua capacità ideale di accumulo batteria basata sui tuoi bisogni energetici e richiedi un preventivo personalizzato."
+    },
+    
+    "formstep_1": {
+        "title": "Passo 1: Informazioni del Sistema Fotovoltaico",
+        "size_title": "Dimensione del Sistema Fotovoltaico (kWp)",
+        "size_placeholder": "10,5 kWp",
+        "size_comment": "Inserisci la potenza di picco dei tuoi pannelli solari in kilowatt",
+        "status_title": "Stato del Sistema Fotovoltaico",
+        "status_1_title": "Sistema Fotovoltaico Esistente",
+        "status_1_description": "Già installato e operativo",
+        "status_2_title": "Sistema Fotovoltaico Pianificato",
+        "status_2_description": "Sarà installato con la batteria",
+
+        "help_size_title": "Dimensione dell'impianto FV:",
+        "help_size_description": "La dimensione dell'impianto ci aiuta a determinare la soluzione di accumulo batteria ottimale per le tue esigenze.",
+        "help_how_to_find_title": "Come trovare la dimensione del tuo impianto FV:",
+        "help_how_to_find_1": "Controlla i tuoi documenti dell'installazione solare",
+        "help_how_to_find_2": "Guarda le specifiche del tuo inverter",
+        "help_how_to_find_3": "Contatta il tuo installatore solare",
+        "help_status_title": "Stato dell'installazione:",
+        "help_status_description": "Lo stato dell'installazione ci aiuta a determinare l'approccio di integrazione ottimale per la tua soluzione di accumulo batteria.",
+        "help_existing": "Esistente: La tua installazione solare è già costruita",
+        "help_planned": "Pianificata: Pianifichi di costruire un'installazione della dimensione specificata"
+        
+    },
+    
+    "formstep_2": {
+        "title": "Passo 2: Compatibilità Inverter",
+        "subtitle": "Seleziona il tuo tipo di inverter",
+        "select_inverter_placeholder": "Seleziona il tuo inverter...",
+        "not_determined": "Non ancora determinato",
+        "other": "Altro",
+        "other_placeholder": "Specifica il tuo modello di inverter",
+        "error_required": "Per favore seleziona un tipo di inverter.",
+
+        "help_title": "Impatti della Compatibilità Inverter",
+        "help_description_1": "La tua scelta dell'inverter determina il metodo di integrazione ottimale per il tuo sistema batteria. Non tutti gli inverter sono ugualmente compatibili con i sistemi di accumulo batteria. Basato sulla tua selezione, raccomandiamo soluzioni accoppiate AC o DC."
+    },
+    
+    "formstep_3": {
+        "title": "Passo 3: Consumo Energetico",
+        "household_persons_label": "Numero di persone nella famiglia",
+        "household_persons_placeholder": "2",
+        "household_persons_help": "Inserisci il numero di persone che vivono nella tua famiglia",
+        "additional_consumers_label": "Consumatori energetici aggiuntivi",
+        "additional_consumers_subtitle": "Seleziona una o più opzioni",
+
+        "energy_needs_title": "Comprensione dei tuoi bisogni energetici",
+        "energy_needs_description": "Le tue informazioni sul consumo energetico giornaliero e stagionale così come le informazioni sui tuoi singoli consumatori ci aiutano a creare un profilo di carico più accurato. Questo ci permette di dimensionare il tuo accumulo più precisamente. Un veicolo elettrico è spesso collegato durante la notte e quindi influenza il profilo di carico giornaliero. Una pompa di calore è usata molto più spesso durante i mesi freddi e quindi ha più influenza sul profilo di carico stagionale.",
+        "consumer_guidelines": "Linee guida per i consumatori energetici:",
+        "heat_pump": "Pompa di calore: Tipicamente 15 - 40 kWh/giorno a seconda della dimensione della casa",
+        "electric_vehicle": "Veicolo elettrico: ~0,2 kWh per km percorso/giorno",
+        "other_consumers": "Altri consumatori elettrici: Pompe per piscine, riscaldamento elettrico, ecc."
+    
+    },
+    
+    "consumers": {
+        "heat_pump_label": "Pompa di calore in kWh/giorno",
+        "heat_pump_placeholder": "kWh/giorno",
+        "heat_pump_help": "Inserisci il consumo giornaliero stimato per la pompa di calore.",
+        "heat_pump_average": "In media, calcoliamo 1,3 kWh/giorno per persona.",
+        "electric_vehicle_label": "Veicolo elettrico in km/giorno",
+        "electric_vehicle_placeholder": "km/giorno",
+        "electric_vehicle_help": "Inserisci l'uso giornaliero stimato del veicolo elettrico.",
+        "electric_vehicle_help_2": "Calcoleremo il consumo in base a una media di 0,2 kWh per chilometro percorso.",
+        "other_consumers_label": "Altri consumatori elettrici in kWh/giorno",
+        "other_consumers_placeholder": "kWh/giorno",
+        "other_consumers_help": "Abbiamo già calcolato 3,9 kWh a persona al giorno. Se necessario, inserisca il consumo giornaliero stimato per ulteriori apparecchi elettrici."
+    },
+    
+    "help": {
+        "toggle": "ℹ️ Serve aiuto?",
+        "hide": "✕ Nascondi"
+    },
+    
+    "navigation": {
+        "back": "← Indietro",
+        "next": "Avanti →",
+        "start": "Inizia",
+        "submit": "Calcola raccomandazione batteria"
+    },
+    
+    "contact": {
+        "header_title": "Richiedi il tuo preventivo personalizzato",
+        "header_description": "Fornisci le tue informazioni di contatto per ricevere un preventivo dettagliato per l'accumulo batteria.",
+        "personal_info_title": "Informazioni Personali",
+        "company_name_label": "Nome Azienda",
+        "first_name_label": "Nome *",
+        "last_name_label": "Cognome *",
+        "email_label": "Indirizzo Email *",
+        "phone_label": "Numero di Telefono",
+        "address_info_title": "Informazioni Indirizzo",
+        "street_label": "Indirizzo *",
+        "postal_code_label": "Codice Postale *",
+        "city_label": "Città *",
+        "additional_notes_label": "Commenti o domande aggiuntive",
+        "additional_notes_placeholder": "Condividi con noi eventuali requisiti speciali, domande o informazioni aggiuntive che ci aiuterebbero a preparare il tuo preventivo...",
+        "installer_question": "Sono un installatore",
+        "installer_yes": "Sì",
+        "installer_no": "No",
+        "privacy_consent": "Acconsento al trattamento dei miei dati personali per la creazione di un preventivo personalizzato. *",
+        "newsletter_consent": "Vorrei ricevere aggiornamenti sulle soluzioni di accumulo batteria e consigli sull'efficienza energetica.",
+        "back": "← Indietro",
+        "submit": "Invia Richiesta"
+    },
+    
+    "results": {
+        "header_title": "La tua raccomandazione batteria",
+        "header_description": "Basato sui tuoi bisogni energetici, abbiamo calcolato la soluzione di accumulo batteria ottimale per te.",
+        "your_details_title": "I tuoi dettagli",
+        "pv_size_result": "Dimensione impianto FV:",
+        "system_status_result": "Stato installazione:",
+        "system_status_existing": "Installato e funzionante",
+        "system_status_planned": "In fase di pianificazione",
+        "inverter_model_result": "Modello inverter:",
+        "num_persons_result": "Numero di persone:",
+        "heat_consumption_result": "Consumo pompa di calore:",
+        "ev_consumption_result": "Consumo veicolo elettrico:",
+        "other_consumption_result": "Altri consumatori:",
+        "battery_system_title": "Sistema batteria raccomandato",
+        "recommended_capacity_label": "Capacità di accumulo raccomandata:",
+        "suggested_product_label": "Prodotto suggerito:",
+        "back": "← Torna al configuratore",
+        "get_offer": "Ottieni ora un preventivo personalizzato"
+    },
+    
+    "usp": {
+        "energy_title": "La tua energia, immagazzinata in modo sostenibile",
+        "energy_description": "Soluzioni batteria intelligenti e sostenibili Second-Life che mantengono le tue luci accese e i tuoi costi energetici bassi.",
+        "self_consumption_title": "Ottimizzazione dell'autoconsumo",
+        "self_consumption_description": "Immagazzina l'energia solare in eccesso durante il giorno e usala quando ne hai più bisogno. Massimizza il tuo investimento FV e riduci la tua dipendenza dalla rete.",
+        "off_grid_title": "Backup e indipendenza dalla rete",
+        "off_grid_description": "Mantieni le tue operazioni critiche in funzione anche quando la rete va giù. I nostri sistemi batteria LFP modulari assicurano continuità energetica senza interruzioni nelle applicazioni residenziali, commerciali e industriali.",
+        "reliability_title": "Affidabilità",
+        "reliability_description": "Garantiamo tutti i nostri prodotti per 10 anni (o 5000 cicli) e offriamo una manutenzione predittiva con un team di supporto svizzero dedicato."
+    },
+    
+    "calculation": {
+        "title": "Ecco come abbiamo calcolato",
+        "base_need_label": "Bisogno base:",
+        "base_need_description": "La capacità base è calcolata come media ponderata della capacità minima basata su FV (1,2× potenza FV) e della capacità basata su persone (3,9 kWh per persona).",
+        "heat_pump_addition_label": "Aggiunta pompa di calore:",
+        "heat_pump_addition_description": "Poiché l'impianto FV copre tipicamente la pompa di calore durante il giorno, il bisogno è moltiplicato per 0,6.",
+        "ev_addition_label": "Aggiunta veicolo elettrico:",
+        "ev_addition_description": "Per coprire il tuo bisogno di ricarica, calcoliamo 0,2 volte l'autonomia giornaliera",
+        "other_addition_label": "Aggiunta altri consumatori elettrici:",
+        "other_addition_description": "Prendiamo direttamente il valore che hai specificato per i consumatori elettrici aggiuntivi e lo aggiungiamo alla capacità richiesta.",
+        "total_capacity_label": "In totale, questo dà una dimensione di accumulo ottimale di circa:",
+        "max_capacity_recommendation": "Per ottimizzare l'autoconsumo, le consigliamo una capacità massima della batteria di",
+        "max_capacity_reason": ", in base alla potenza del suo impianto fotovoltaico.",
+        "max_capacity_reason_addition": "(Massimo: potenza nominale dell'impianto fotovoltaico x 2)",
+        "disclaimer_text": "Questa raccomandazione è basata su una stima approssimativa dei tuoi dati. Per un dimensionamento preciso e una selezione ottimale del prodotto, contattaci per una consulenza individuale - così possiamo sviluppare insieme la migliore soluzione per il tuo progetto."
+    },
+    
+    "units": {
+        "persons": "persona/e",
+        "kwh_night": "kWh/notte",
+        "km_day": "km/giorno",
+        "kwh_day": "kWh/giorno",
+        "kwh": "kWh",
+        "kwp": "kWp"
+    },
+
+    "success": {
+        "title": "Modulo inviato con successo",
+        "meta_description": "Grazie per la sua richiesta. La contatteremo a breve.",
+        "heading": "Grazie per la sua richiesta!",
+        "message": "Abbiamo ricevuto le sue informazioni e la contatteremo a breve.",
+        "back_button": "Torna alla homepage"
+    },
+
+    "option-comment": "Scegli un'opzione", 
+    "multi-option-comment": "Scegli una o più opzioni"
+}

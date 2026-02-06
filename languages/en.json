@@ -1,0 +1,185 @@
+{
+    "meta": {
+        "title": "Battery Storage Configurator",
+        "meta_description": "Find your ideal battery storage capacity based on your energy needs and request a personalized quote."
+    },
+    
+    "header": {
+        "homepagebutton": "Homepage"
+    },
+    
+    "form": {
+        "header_title": "Battery Storage Configurator",
+        "header_description": "Find your ideal battery storage capacity based on your energy needs and request a personalized quote."
+    },
+    
+    "formstep_1": {
+        "title": "Step 1: Photovoltaic System Information",
+        "size_title": "Photovoltaic System Size (kWp)",
+        "size_placeholder": "10.5 kWp",
+        "size_comment": "Enter the peak power of your solar panels in kilowatts",
+        "status_title": "Photovoltaic System Status",
+        "status_1_title": "Existing Photovoltaic System",
+        "status_1_description": "Already installed and operational",
+        "status_2_title": "Planned Photovoltaic System",
+        "status_2_description": "Will be installed with the battery",
+
+        "help_size_title": "PV installation size:",
+        "help_size_description": "The size of the installation helps us determine the optimal battery storage solution for your needs.",
+        "help_how_to_find_title": "How to find your PV installation size:",
+        "help_how_to_find_1": "Check your solar installation documents",
+        "help_how_to_find_2": "Look at your inverter specifications",
+        "help_how_to_find_3": "Contact your solar installer",
+        "help_status_title": "Installation status:",
+        "help_status_description": "The installation status helps us determine the optimal integration approach for your battery storage solution.",
+        "help_existing": "Existing: Your solar installation is already built",
+        "help_planned": "Planned: You plan to build an installation of the specified size"
+    },
+
+    "formstep_2": {
+        "title": "Step 2: Inverter Compatibility",
+        "subtitle": "Select your inverter type",
+        "select_inverter_placeholder": "Select your inverter...",
+        "not_determined": "Not yet determined",
+        "other": "Other",
+        "other_placeholder": "Please specify your inverter model",
+        "error_required": "Please select an inverter type.",
+
+        "help_title": "Inverter Compatibility Impacts",
+        "help_description_1": "Not all inverters are equally compatible with battery storage systems. Based on your selection, we recommend either AC or DC coupled solutions."
+    },
+    
+    "formstep_3": {
+        "title": "Step 3: Energy Consumption",
+        "household_persons_label": "Number of people in the household",
+        "household_persons_placeholder": "2",
+        "household_persons_help": "Enter the number of people living in your household",
+        "additional_consumers_label": "Additional energy consumers",
+        "additional_consumers_subtitle": "Select one or more options",
+
+        "energy_needs_title": "Understanding your energy needs",
+        "energy_needs_description": "Your daily and seasonal energy consumption information as well as information about your individual consumers help us create a more accurate load profile. This allows us to size your storage more precisely. An electric vehicle is often plugged in at night and therefore influences the daily load profile. A heat pump is used much more often during the cold months and therefore has more influence on the seasonal load profile.",
+        "consumer_guidelines": "Guidelines for energy consumers:",
+        "heat_pump": "Heat pump: Typically 15 - 40 kWh/day depending on house size",
+        "electric_vehicle": "Electric vehicle: ~0.2 kWh per km driven/day",
+        "other_consumers": "Other electrical consumers: Pool pumps, electric heating, etc."
+    },
+    
+    "consumers": {
+        "heat_pump_label": "Heat pump in kWh/day",
+        "heat_pump_placeholder": "kWh/day",
+        "heat_pump_help": "Enter the estimated daily consumption for the heat pump.",
+        "heat_pump_average": "On average, we calculate 1.3 kWh/day per person.",
+        "electric_vehicle_label": "Electric vehicle in km/day",
+        "electric_vehicle_placeholder": "km/day",
+        "electric_vehicle_help": "Enter the estimated daily usage of the electric vehicle.",
+        "electric_vehicle_help_2": "We will calculate the consumption based on an average of 0.2 kWh per km driven.",
+        "other_consumers_label": "Other electrical consumers in kWh/day",
+        "other_consumers_placeholder": "kWh/day",
+        "other_consumers_help": "We already account for 3.9 kWh per person per day. Please enter the estimated daily consumption of any additional electrical devices."
+    },
+    
+    "help": {
+        "toggle": "ℹ️ Need help?",
+        "hide": "✕ Hide"
+    },
+    
+    "navigation": {
+        "back": "← Back",
+        "next": "Next →",
+        "start": "Start",
+        "submit": "Calculate battery recommendation"
+    },
+    
+    "contact": {
+        "header_title": "Request your personalized quote",
+        "header_description": "Please provide your contact information to receive a detailed battery storage quote.",
+        "personal_info_title": "Personal Information",
+        "company_name_label": "Company Name",
+        "first_name_label": "First Name *",
+        "last_name_label": "Last Name *",
+        "email_label": "Email Address *",
+        "phone_label": "Phone Number",
+        "address_info_title": "Address Information",
+        "street_label": "Address *",
+        "postal_code_label": "Postal Code *",
+        "city_label": "City *",
+        "additional_notes_label": "Additional comments or questions",
+        "additional_notes_placeholder": "Please share with us any special requirements, questions, or additional information that would help us prepare your quote...",
+        "installer_question": "I am an installer",
+        "installer_yes": "Yes",
+        "installer_no": "No",
+        "privacy_consent": "I agree to the processing of my personal data for the purpose of creating a personalized quote. *",
+        "newsletter_consent": "I would like to receive updates on battery storage solutions and energy efficiency tips.",
+        "back": "← Back",
+        "submit": "Send Request"
+    },
+    
+    "results": {
+        "header_title": "Your battery recommendation",
+        "header_description": "Based on your energy needs, we have calculated the optimal battery storage solution for you.",
+        "your_details_title": "Your details",
+        "pv_size_result": "PV installation size:",
+        "system_status_result": "Installation status:",
+        "system_status_existing": "Installed and running",
+        "system_status_planned": "Under planning",
+        "inverter_model_result": "Inverter model:",
+        "num_persons_result": "Number of people:",
+        "heat_consumption_result": "Heat pump consumption:",
+        "ev_consumption_result": "Electric vehicle consumption:",
+        "other_consumption_result": "Other consumers:",
+        "battery_system_title": "Recommended battery system",
+        "recommended_capacity_label": "Recommended storage capacity:",
+        "suggested_product_label": "Suggested product:",
+        "back": "← Back to configurator",
+        "get_offer": "Get a personalized quote now"
+    },
+    
+    "usp": {
+        "energy_title": "Your energy, stored sustainably",
+        "energy_description": "Smart and sustainable Second-Life battery solutions that keep your lights on and your energy costs low.",
+        "self_consumption_title": "Self-consumption optimization",
+        "self_consumption_description": "Store excess solar energy during the day and use it when you need it most. Maximize your PV investment and reduce your grid dependence.",
+        "off_grid_title": "Backup and grid independence",
+        "off_grid_description": "Keep your critical operations running even when the grid goes down. Our modular LFP battery systems ensure seamless energy continuity in residential, commercial, and industrial applications.",
+        "reliability_title": "Reliability",
+        "reliability_description": "We guarantee all our products for 10 years (or 5,000 cycles) and offer predictive maintenance with a dedicated Swiss support team."
+    },
+    
+    "calculation": {
+        "title": "Here's how we calculated",
+        "base_need_label": "Base need:",
+        "base_need_description": "The base capacity is calculated as a weighted average of the PV-based minimum capacity (1.2× PV power) and the person-based capacity (3.9 kWh per person).",
+        "heat_pump_addition_label": "Heat pump addition:",
+        "heat_pump_addition_description": "Since the PV installation typically covers the heat pump during the day, the need is multiplied by 0.6.",
+        "ev_addition_label": "Electric vehicle addition:",
+        "ev_addition_description": "To cover your charging needs, we calculate 0.2 times the daily range",
+        "other_addition_label": "Other electrical consumers addition:",
+        "other_addition_description": "We directly take the value you specified for additional electrical consumers and add it to the required capacity.",
+        "total_capacity_label": "In total, this gives an optimal storage size of approximately:",
+        "max_capacity_recommendation": "Based on your PV system's output, we recommend a maximum battery capacity of",
+        "max_capacity_reason": "to optimize self-consumption.",
+        "max_capacity_reason_addition": "(Maximum: nominal PV system output x 2)",
+        "disclaimer_text": "This recommendation is based on a rough estimate of your data. For precise sizing and optimal product selection, please contact us for individual consultation - this way we can develop the best solution for your project together."
+    },
+    
+    "units": {
+        "persons": "person(s)",
+        "kwh_night": "kWh/night",
+        "km_day": "km/day",
+        "kwh_day": "kWh/day",
+        "kwh": "kWh",
+        "kwp": "kWp"
+    },
+
+    "success": {
+        "title": "Form Successfully Submitted",
+        "meta_description": "Thank you for your inquiry. We will contact you shortly.",
+        "heading": "Thank you for your inquiry!",
+        "message": "We have received your information and will contact you shortly.",
+        "back_button": "Back to Homepage"
+    },
+
+    "option-comment": "Choose an option",
+    "multi-option-comment": "Choose one or more options"
+}

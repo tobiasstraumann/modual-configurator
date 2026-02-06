@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">Battery Storage Configurator</title>
+    <meta name="description" content="Find your ideal battery storage capacity based on your energy needs and request a personalized quote.">
+    <meta name="theme-color" content="#fbba00">
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w,d,s,l,i){
+            w[l]=w[l]||[];w[l].push({
+                'gtm.start': new Date().getTime(),event:'gtm.js'
+            });
+            var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
+            j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+            f.parentNode.insertBefore(j,f);
+        })
+        (window,document,'script','dataLayer','GTM-PJX2GTVT');
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/favicon-180.png">
+    <style>
+        body {
+            background: #ffffff; /* White on desktop */
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* Yellow background on mobile */
+        @media (max-width: 768px) {
+            body {
+                background: #fbba00;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PJX2GTVT" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <script>
+        (function() {
+            const supportedLanguages = ['en', 'de', 'fr', 'it'];
+            
+            function detectBestLanguage() {
+                const browserLang = navigator.language.split('-')[0].toLowerCase();
+                if (supportedLanguages.includes(browserLang)) {
+                    return browserLang;
+                }
+                return 'en';
+            }
+            const targetLanguage = detectBestLanguage();
+            window.location.replace(`/configurator.html?lang=${targetLanguage}`);
+        })();
+    </script>
+</body>
+</html>

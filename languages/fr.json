@@ -1,0 +1,186 @@
+{
+    "meta": {
+        "title": "Configurateur pour batteries de stockage d'énergie",
+        "meta_description": "Estimez la capacité idéale pour votre batterie de stockage d'énergie sur la base de vos besoins énergétiques et demandez un devis personnalisé."
+    },
+    
+    "header": {
+        "homepagebutton": "Homepage"
+    },
+    
+    "form": {
+        "header_title": "Configurateur pour batteries de stockage d'énergie",
+        "header_description": "Estimez la capacité idéale pour votre batterie de stockage d'énergie sur la base de vos besoins énergétiques et demandez un devis personnalisé."
+    },
+
+    "formstep_1": {
+        "title": "Étape 1: informations sur votre installation photovoltaïque",
+        "size_title": "Taille de votre installation photovoltaïque (kWc)",
+        "size_placeholder": "10,5 kWc",
+        "size_comment": "Entrez la puissance crête de vos panneaux solaires en kilowatts",
+        "status_title": "Statut de votre installation photovoltaïque",
+        "status_1_title": "Installation existante",
+        "status_1_description": "Déjà installée et opérationnelle",
+        "status_2_title": "Installation prévue",
+        "status_2_description": "Sera installé avec la batterie",
+
+        "help_size_title": "Taille de l'installation PV :",
+        "help_size_description": "La taille de l'installation nous aide à déterminer la capacité de stockage idéale par rapport à votre production d'énergie solaire.",
+        "help_how_to_find_title": "Comment trouver la taille de votre installation PV :",
+        "help_how_to_find_1": "Vérifiez la documentation de votre installation solaire",
+        "help_how_to_find_2": "Consultez les spécifications de votre onduleur",
+        "help_how_to_find_3": "Contactez votre installateur solaire",
+        "help_status_title": "Statut de l'installation :",
+        "help_status_description": "Le statut de l'installation nous aide à déterminer l'approche d'intégration optimale pour votre solution de stockage batterie.",
+        "help_existing": "Existante : Votre installation solaire est déjà construite",
+        "help_planned": "Prévue : Vous planifiez la construction d'une installation de la taille spécifiée"  
+    },
+    
+    "formstep_2": {
+        "title": "Étape 2: compatibilité onduleur",
+        "subtitle": "Sélectionnez votre onduleur",
+        "select_inverter_placeholder": "Sélectionnez votre onduleur...",
+        "not_determined": "Pas encore déterminé",
+        "other": "Autre",
+        "other_placeholder": "Veuillez spécifier votre modèle d'onduleur",
+        "error_required": "Veuillez sélectionner un type d'onduleur.",
+
+        "help_title": "Compatibilité onduleur",
+        "help_description_1": "Tous les onduleurs ne sont pas compatibles avec toutes les batteries de stockage d'énergie. Basé sur votre sélection, nous recommandons une batterie DC qui se connectera à votre onduleur, ou une batterie AC."
+    },
+    
+    "formstep_3": {
+        "title": "Étape 3: consommation énergétique",
+        "household_persons_label": "Nombre de personnes dans le foyer",
+        "household_persons_placeholder": "2",
+        "household_persons_help": "Entrez le nombre de personnes vivant dans votre foyer",
+        "additional_consumers_label": "Autres consommateurs d'électricité",
+
+        "energy_needs_title": "Comprendre vos besoins énergétiques",
+        "energy_needs_description": "Vos informations sur votre consommation d'énergie quotidienne et saisonnière ainsi que les informations sur vos consommateurs individuels nous aident à créer un profil de charge plus précis. Ce qui nous permet de dimensionner votre batterie de stockage en fonction de vos besoins. Un véhicule électrique est souvent branché pendant la nuit et influence donc le profil de charge quotidien. Une pompe à chaleur est utilisée beaucoup plus souvent pendant les mois froids et influence donc davantage le profil de charge saisonnier.",
+        "consumer_guidelines": "Informations sur les consommateurs énergétiques :",
+        "heat_pump": "Pompe à chaleur : Typiquement 15 - 40 kWh/jour selon la taille de la maison",
+        "electric_vehicle": "Véhicule électrique : ~0,2 kWh par km parcouru/jour",
+        "other_consumers": "Autres consommateurs électriques : Pompes de piscine, chauffage électrique, etc."
+    },
+    
+    "consumers": {
+        "heat_pump_label": "Pompe à chaleur en kWh/jour",
+        "heat_pump_placeholder": "kWh/jour",
+        "heat_pump_help": "Entrez la consommation quotidienne estimée de votre pompe à chaleur.",
+        "heat_pump_average": "En moyenne, nous calculons 1,3 kWh/jour par personne.",
+        "electric_vehicle_label": "Véhicule électrique en km/jour",
+        "electric_vehicle_placeholder": "km/jour",
+        "electric_vehicle_help": "Entrez l'utilisation quotidienne estimée de votre véhicule électrique.",
+        "electric_vehicle_help_2": "Nous calculerons la consommation sur la base d'une moyenne de 0,2 kWh par kilomètre parcouru.",
+        "other_consumers_label": "Autres consommateurs électriques en kWh/jour",
+        "other_consumers_placeholder": "kWh/jour",
+        "other_consumers_help": "Nous tenons déjà compte de 3,9 kWh par personne et par jour. Veuillez indiquer, le cas échéant, la consommation quotidienne supplémentaire d'autres appareils électriques."
+    },
+    
+    "help": {
+        "toggle": "ℹ️ Besoin d'aide ?",
+        "hide": "x Cacher"
+    },
+    
+    "navigation": {
+        "start": "Commencer",
+        "back": "← Retour",
+        "next": "Suivant →",
+        "submit": "Calculer la taille de batterie recommandée"
+    },
+    
+    "contact": {
+        "header_title": "Demandez votre devis personnalisé",
+        "header_description": "Veuillez fournir vos informations de contact pour recevoir un devis personnalisé pour votre batterie de stockage.",
+        "personal_info_title": "Informations personnelles",
+        "company_name_label": "Nom de l'entreprise",
+        "first_name_label": "Prénom *",
+        "last_name_label": "Nom *",
+        "email_label": "Adresse e-mail *",
+        "phone_label": "Numéro de téléphone",
+        "address_info_title": "Adresse",
+        "street_label": "Rue *",
+        "postal_code_label": "Code Postal *",
+        "city_label": "Ville *",
+        "additional_notes_label": "Commentaires ou questions supplémentaires",
+        "additional_notes_placeholder": "Veuillez partager avec nous toute exigence spéciale, questions ou informations supplémentaires qui nous aideraient à préparer votre devis...",
+        "installer_question": "Je suis un installateur",
+        "installer_yes": "Oui",
+        "installer_no": "Non",
+        "privacy_consent": "J'accepte le traitement de mes données personnelles dans le but de créer un devis personnalisé. *",
+        "newsletter_consent": "Je souhaite recevoir des mises à jour sur les solutions de stockage batterie et des conseils d'efficacité énergétique.",
+        "back": "← Retour",
+        "submit": "Envoyer la demande"
+    },
+    
+    "results": {
+        "header_title": "Votre recommandation personalisée de batterie de stockage",
+        "header_description": "Basé sur vos besoins énergétiques, nous avons calculé la taille de batterie de stockage optimale pour vous.",
+        "your_details_title": "Vos détails",
+        "pv_size_result": "Taille installation PV :",
+        "system_status_result": "Statut de votre installation photovoltaïque :",
+        "system_status_existing": "Installation existante",
+        "system_status_planned": "Installation prévue", 
+        "inverter_model_result": "Modèle d'onduleur :",
+        "num_persons_result": "Nombre de personnes :",
+        "heat_consumption_result": "Consommation de votre pompe à chaleur :",
+        "ev_consumption_result": "Consommation de votre véhicule électrique :",
+        "other_consumption_result": "Autres consommateurs :",
+        "battery_system_title": "Batterie recommandée",
+        "recommended_capacity_label": "Capacité de stockage recommandée :",
+        "suggested_product_label": "Produit suggéré :",
+        "back": "← Retour au configurateur",
+        "get_offer": "Obtenez maintenant un devis personnalisé"
+    },
+    
+    "usp": {
+        "energy_title": "Votre énergie, stockée durablement",
+        "energy_description": "Solutions de batterie intelligentes et durables Second-Life qui maintiennent vos lumières allumées et vos coûts énergétiques bas.",
+        
+        "self_consumption_title": "Optimisation de l'autoconsommation",
+        "self_consumption_description": "Stockez l'énergie solaire excédentaire pendant la journée et utilisez-la quand vous en avez le plus besoin. Maximisez votre investissement PV et réduisez votre dépendance au réseau.",
+        
+        "off_grid_title": "Indépendance énergétique et alimentation de secours",
+        "off_grid_description": "Assurez le fonctionnement de vos processus critiques même en cas de coupure de courant. Nos systèmes de batteries modulaires LFP garantissent une alimentation électrique continue pour les applications résidentielles, commerciales et industrielles.",
+        
+        "reliability_title": "Fiabilité",
+        "reliability_description": "Nous garantissons tous nos produits pendant 10 ans (ou 5000 cycles) et proposons une maintenance prédictive avec une équipe de support suisse dédiée."
+    },
+    
+    "calculation": {
+        "title": "Voici comment nous avons calculé",
+        "base_need_label": "Besoin de base :",
+        "base_need_description": "La capacité de base est calculée comme une moyenne pondérée de la capacité minimale en fonction de votre installation photovoltaïque (1,2× puissance PV) et de la capacité basée sur le nombre de personnes (3,9 kWh par personne).",
+        "heat_pump_addition_label": "Pompe à chaleur :",
+        "heat_pump_addition_description": "Comme l'installation PV couvre généralement la pompe à chaleur pendant la journée, le besoin quotidien est multiplié par 0,6.",
+        "ev_addition_label": "Véhicule électrique :",
+        "ev_addition_description": "Pour couvrir votre besoin de charge, nous calculons 0,2 kWh par km parcouru quotidiennement.",
+        "other_addition_label": "Autres consommateurs électriques :",
+        "other_addition_description": "Nous reprenons directement la valeur que vous avez spécifiée pour les consommateurs électriques supplémentaires et l'ajoutons à la capacité nécessaire.",
+        "total_capacity_label": "Au total, cela donne une taille de stockage optimale d'environ :",
+        "max_capacity_recommendation": "Pour optimiser votre autoconsommation, nous vous recommandons une capacité de batterie maximale de",
+        "max_capacity_reason": ", en fonction de la puissance de votre installation photovoltaïque.",
+        "max_capacity_reason_addition": "(Maximum : puissance nominale de l'installation PV x 2)",
+        "disclaimer_text": "Cette recommandation est basée sur une estimation approximative de vos données. N'hésitez pas à nous contater pour un calcul plus précis et un conseil personnalisé quant à nos produits. Nous nous ferons un plaisir de trouver ensemble la meilleure solution pour votre projet."
+    },
+    
+    "units": {
+        "persons": "personne(s)",
+        "km_day": "km/jour",
+        "kwh_day": "kWh/jour",
+        "kwh": "kWh", 
+        "kwp": "kWc"
+    }, 
+
+    "success": {
+        "title": "Formulaire envoyé avec succès",
+        "meta_description": "Merci pour votre demande. Nous vous contactons sous peu.",
+        "heading": "Merci pour votre demande !",
+        "message": "Nous avons reçu vos informations et vous contacterons sous peu.",
+        "back_button": "Retour à l'accueil"
+    },
+
+    "option-comment": "Choisissez une option", 
+    "multi-option-comment": "Sélectionnez une ou plusieurs options"
+}

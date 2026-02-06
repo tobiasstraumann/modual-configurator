@@ -1,0 +1,14 @@
+# Redirect old language paths to index.html
+RewriteEngine On
+
+# Set index.html as the default directory index
+DirectoryIndex index.html
+
+# Redirect /de, /en, /fr, /it to index.html
+RewriteRule ^(en|de|fr|it)/?$ /index.html [R=301,L]
+
+# Redirect /de/*, /en/*, etc to index.html  
+RewriteRule ^(en|de|fr|it)/.* /index.html [R=301,L]
+
+# Handle 404s by serving index.html
+ErrorDocument 404 /index.html
